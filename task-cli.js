@@ -3,7 +3,7 @@
 const fs = require('fs');
 const args = process.argv.slice(2);
 const command = args[0];
-const FILE_PATH = "./tasks.json";
+const FILE_PATH = process.env.TASK_FILE || "./tasks.json";
 
 function readTasks() {
   try {
