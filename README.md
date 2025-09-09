@@ -2,6 +2,7 @@
 
 A simple command-line tool for managing tasks using a local JSON file.
 
+## Project URL for roadmap.sh: https://roadmap.sh/projects/task-tracker
 ## Features
 
 - Add new tasks with descriptions
